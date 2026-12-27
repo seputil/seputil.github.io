@@ -4,7 +4,7 @@
 
 ### 🧰 Support
 - Discord: seputil
-- Twitter: https://twitter.com/seputil
+- Twitter: https://x.com/seputil
 
 ##  
 
