@@ -3,8 +3,8 @@
 
 
 ### 🧰 Support
-- Discord: shiftstep
-- Twitter: https://twitter.com/shiftstepp
+- Discord: seputil
+- Twitter: https://twitter.com/seputil
 
 ##  
 
